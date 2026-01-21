@@ -1,9 +1,9 @@
 import { motion } from 'motion/react';
 import { ArrowDown, Mail, Linkedin, Phone } from 'lucide-react';
-import portraitImage from 'figma:asset/f8428c00b6c5256d65ae90162606e1a97f9ef5d8.png';
-import project1Image from 'figma:asset/6281430271122db4bb916af09831118abccb0787.png';
-import project2Image from 'figma:asset/9136aaccbbbd628dfa43a310ee42406ba2cd5fa1.png';
-import project3Image from 'figma:asset/05b37c8ff3e839304cd6124959aae1cc8e41566e.png';
+import portraitImage from 'figma:asset/portrait.png';
+import project1Image from 'figma:asset/project-1-ultrasound-app.png';
+import project2Image from 'figma:asset/project-2-occupational-therapy.png';
+import project3Image from 'figma:asset/project-3-ultrasound-redesign.png';
 
 interface HomePageProps {
   onProjectClick: (projectId: number) => void;

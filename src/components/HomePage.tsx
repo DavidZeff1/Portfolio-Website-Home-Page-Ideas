@@ -51,7 +51,7 @@ export function HomePage({ onProjectClick }: HomePageProps) {
       {/* Navigation */}
       <nav className="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-neutral-200">
         <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-          <a href="#home" className="text-2xl font-semibold text-neutral-900">sz</a>
+          <a href="#home" className="text-2xl font-semibold text-neutral-900">SL</a>
           <div className="flex items-center gap-8">
             <a href="#work" className="font-medium text-neutral-600 hover:text-neutral-900 transition-colors">Work</a>
             <a href="#about" className="font-medium text-neutral-600 hover:text-neutral-900 transition-colors">About</a>

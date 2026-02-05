@@ -1622,3 +1622,12 @@ html {
   inherits: false;
   initial-value: 0;
 }
+
+@media (min-width: 768px) {
+  .md\:hidden {
+    display: none !important;
+  }
+  .md\:flex {
+    display: flex !important;
+  }
+}

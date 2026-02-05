@@ -1,0 +1,28 @@
+import { useState } from 'react';
+import { HomePage } from './components/HomePage';
+import { CaseStudy } from './components/CaseStudy';
+
+export default function App() {
+  const [currentView, setCurrentView] = useState<'home' | 'project'>('home');
+  const [selectedProject, setSelectedProject] = useState<number | null>(null);
+
+  const handleProjectClick = (projectId: number) => {
+    setSelectedProject(projectId);
+    setCurrentView('project');
+  };
+
+  const handleBackToHome = () => {
+    setCurrentView('home');
+    setSelectedProject(null);
+  };
+
+  return (
+    <div className="min-h-screen">
+      {currentView === 'home' ? (
+        <HomePage onProjectClick={handleProjectClick} />
+      ) : (
+        <CaseStudy projectId={selectedProject!} onBack={handleBackToHome} />
+      )}
+    </div>
+  );
+}

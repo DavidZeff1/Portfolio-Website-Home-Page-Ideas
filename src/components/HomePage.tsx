@@ -148,7 +148,8 @@ export function HomePage({ onProjectClick }: HomePageProps) {
                   <ArrowDown className="w-5 h-5" />
                 </a>
                 <a 
-                  href="/resume.pdf"
+                  href="/shkediazresume.pdf"
+                  download="Shkedia_Luzzatto_Resume.pdf"
                   className="text-neutral-900 underline hover:text-neutral-600 transition-colors"
                 >
                   Resume
@@ -332,7 +333,7 @@ export function HomePage({ onProjectClick }: HomePageProps) {
               </a>
               
               <a
-                href="https://linkedin.com"
+                href="https://www.linkedin.com/in/shkedia-luzzatto-zeff"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="bg-white p-8 rounded-2xl transition-all duration-300 hover:shadow-2xl hover:-translate-y-1 group"

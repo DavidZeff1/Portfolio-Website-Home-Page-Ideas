@@ -207,7 +207,7 @@ export function HomePage({ onProjectClick }: HomePageProps) {
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     />
                   </div>
-                  <div className="p-8">
+                  <div className="p-6 md:p-8">
                     <p className="text-sm font-medium text-neutral-500 mb-2">{project.category}</p>
                     <h3 className="text-2xl font-semibold text-neutral-900 mb-3">{project.title}</h3>
                     <p className="text-lg text-neutral-600 mb-4 leading-[1.6]">{project.description}</p>

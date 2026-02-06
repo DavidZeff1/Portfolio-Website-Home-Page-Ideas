@@ -890,12 +890,12 @@ export function CaseStudy({
               </h2>
               <div className="relative">
                 {/* Process Timeline */}
-                <div className="flex justify-between items-start relative">
+                <div className="flex flex-col md:flex-row justify-between items-center md:items-start gap-12 md:gap-0 relative">
                   {project.designProcess.map(
                     (step: any, index: number) => (
                       <div
                         key={index}
-                        className="flex-1 relative"
+                        className="flex-1 relative w-full"
                         style={{ zIndex: 1 }}
                       >
                         <div className="flex flex-col items-center text-center">

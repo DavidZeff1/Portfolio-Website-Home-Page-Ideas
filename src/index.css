@@ -1631,3 +1631,17 @@ html {
     display: flex !important;
   }
 }
+
+/* Design Process Section - Row layout on desktop */
+.design-process-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+@media (min-width: 1024px) {
+  .design-process-grid {
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1rem;
+  }
+}

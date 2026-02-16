@@ -588,7 +588,7 @@ export function CaseStudy({
       role: "UX/UI Designer",
       platforms: "Web dashboard (clinician) and mobile app (patient)",
       overview:
-        "Design a clinician dashboard for reviewing ultrasound scans and managing live remote ultrasound sessions. The system includes a waiting room and queue, allowing clinicians to see which patients are in line, in the waiting room, or ready to start. A complementary patient mobile experience supports queue visibility, preparation, and live sessions.",
+        "This project focused on creating a clinician dashboard for reviewing ultrasound scans and managing live remote ultrasound sessions. The system includes a structured waiting room and queue, enabling clinicians to see which patients are in line, preparing, or ready to begin. A complementary patient mobile experience supports queue visibility, scan preparation, and live session participation.",
       problem:
         "The existing dashboard was cluttered and difficult to understand. Key actions such as \"Create Key\" and access to the waiting room were hidden, icons were unclear, and patient status in the queue was confusing. Too much information appeared at once, increasing cognitive load during live sessions.",
       goals: [

@@ -574,27 +574,6 @@ export function ClinicianDashboardCaseStudy({
             </motion.div>
           </div>
         </section>
-        {/* Thank You & View More */}
-        <section className="py-20 px-6 bg-neutral-900">
-          <div className="max-w-6xl mx-auto">
-            <motion.div
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              className="text-center py-12"
-            >
-              <h2 className="text-5xl font-bold text-white mb-6">
-                Thank You For Watching
-              </h2>
-              <button
-                onClick={onBack}
-                className="inline-flex items-center gap-2 px-8 py-4 bg-white text-neutral-900 rounded-full hover:bg-neutral-200 transition-colors text-lg cursor-pointer"
-              >
-                View More Projects
-              </button>
-            </motion.div>
-          </div>
-        </section>
       </div>
     </div>
   );

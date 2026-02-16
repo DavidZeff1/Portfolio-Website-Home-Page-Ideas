@@ -14,6 +14,12 @@ export default function App() {
   const handleBackToHome = () => {
     setCurrentView('home');
     setSelectedProject(null);
+    setTimeout(() => {
+      const workSection = document.getElementById('work');
+      if (workSection) {
+        workSection.scrollIntoView({ behavior: 'smooth' });
+      }
+    }, 100);
   };
 
   return (

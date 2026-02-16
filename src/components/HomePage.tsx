@@ -125,7 +125,7 @@ export function HomePage({ onProjectClick }: HomePageProps) {
               transition={{ duration: 0.8 }}
             >
               <p className="font-medium text-neutral-600 mb-4 text-lg">Hey there!</p>
-              <h1 className="text-4xl md:text-5xl font-extrabold text-neutral-900 mb-6 leading-[1.5]">
+              <h1 className="text-5xl md:text-5xl font-extrabold text-neutral-900 mb-6 leading-[1.5]">
                 I'm Shkedia Luzzatto,<br />a Product Designer.
               </h1>
               <p className="text-lg text-neutral-600 mb-6 leading-[1.6]">

@@ -227,17 +227,12 @@ export function ClinicianDashboardCaseStudy({
           </div>
         </section>
 
-        {/* Solution Header - Clinician Dashboard */}
-        <section className="py-12 px-6 bg-[#4C94AE]/5">
+        {/* Solution - Clinician Dashboard */}
+        <section className="py-20 px-6 bg-[#4C94AE]/5">
           <div className="max-w-6xl mx-auto">
             <h2 className="text-sm uppercase tracking-wide text-[#4C94AE] font-semibold mb-2">Solution</h2>
-            <h3 className="text-4xl md:text-5xl font-bold text-neutral-900">Clinician Dashboard</h3>
-          </div>
-        </section>
+            <h3 className="text-4xl md:text-5xl font-bold text-neutral-900 mb-8">Clinician Dashboard</h3>
 
-        {/* Clinician Solutions */}
-        <section className="py-16 px-6 bg-[#4C94AE]/5">
-          <div className="max-w-6xl mx-auto">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -397,17 +392,12 @@ export function ClinicianDashboardCaseStudy({
           </div>
         </section>
 
-        {/* Solution Header - Patient App */}
-        <section className="py-12 px-6 bg-[#4C94AE]/5">
+        {/* Solution - Patient App */}
+        <section className="py-20 px-6 bg-[#4C94AE]/5">
           <div className="max-w-6xl mx-auto">
             <h2 className="text-sm uppercase tracking-wide text-[#4C94AE] font-semibold mb-2">Solution</h2>
-            <h3 className="text-4xl md:text-5xl font-bold text-neutral-900">Patient App</h3>
-          </div>
-        </section>
+            <h3 className="text-4xl md:text-5xl font-bold text-neutral-900 mb-8">Patient App</h3>
 
-        {/* Patient Solutions */}
-        <section className="py-16 px-6 bg-[#4C94AE]/5">
-          <div className="max-w-6xl mx-auto">
             <motion.div
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -581,6 +571,27 @@ export function ClinicianDashboardCaseStudy({
               <p className="text-xl leading-[1.5] text-white max-w-4xl">
                 {project.outcome}
               </p>
+            </motion.div>
+          </div>
+        </section>
+        {/* Thank You & View More */}
+        <section className="py-20 px-6 bg-neutral-900">
+          <div className="max-w-6xl mx-auto">
+            <motion.div
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              className="text-center py-12"
+            >
+              <h2 className="text-5xl font-bold text-white mb-6">
+                Thank You For Watching
+              </h2>
+              <button
+                onClick={onBack}
+                className="inline-flex items-center gap-2 px-8 py-4 bg-white text-neutral-900 rounded-full hover:bg-neutral-200 transition-colors text-lg cursor-pointer"
+              >
+                View More Projects
+              </button>
             </motion.div>
           </div>
         </section>

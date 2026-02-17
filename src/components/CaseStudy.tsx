@@ -729,7 +729,25 @@ export function CaseStudy({
           </div>
         </section>
 
-
+        {/* View More */}
+        <section className="py-20 px-6">
+          <div className="max-w-6xl mx-auto">
+            <motion.div
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              className="text-center py-12"
+            >
+              <button
+                onClick={onBack}
+                className="inline-flex items-center gap-2 px-8 py-4 bg-neutral-900 text-white rounded-full hover:bg-neutral-700 transition-colors text-lg"
+              >
+                View More Projects
+                <ExternalLink className="w-5 h-5" />
+              </button>
+            </motion.div>
+          </div>
+        </section>
       </div>
     );
   }
@@ -801,7 +819,25 @@ export function CaseStudy({
           </div>
         </section>
 
-
+        {/* View More */}
+        <section className="py-20 px-6">
+          <div className="max-w-6xl mx-auto">
+            <motion.div
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              className="text-center py-12"
+            >
+              <button
+                onClick={onBack}
+                className="inline-flex items-center gap-2 px-8 py-4 bg-neutral-900 text-white rounded-full hover:bg-neutral-700 transition-colors text-lg"
+              >
+                View More Projects
+                <ExternalLink className="w-5 h-5" />
+              </button>
+            </motion.div>
+          </div>
+        </section>
       </div>
     );
   }
@@ -1268,7 +1304,21 @@ export function CaseStudy({
               </div>
             </motion.div>
 
-
+            {/* View More */}
+            <motion.div
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              className="text-center py-12"
+            >
+              <button
+                onClick={onBack}
+                className="inline-flex items-center gap-2 px-8 py-4 bg-neutral-900 text-white rounded-full hover:bg-neutral-700 transition-colors text-lg"
+              >
+                View More Projects
+                <ExternalLink className="w-5 h-5" />
+              </button>
+            </motion.div>
           </div>
         </section>
       </div>
@@ -1542,7 +1592,21 @@ export function CaseStudy({
             </div>
           </motion.div>
 
-
+          {/* View More */}
+          <motion.div
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="text-center pt-12"
+          >
+            <button
+              onClick={onBack}
+              className="inline-flex items-center gap-2 px-8 py-4 bg-neutral-900 text-white rounded-full hover:bg-neutral-700 transition-colors"
+            >
+              View More Projects
+              <ExternalLink className="w-5 h-5" />
+            </button>
+          </motion.div>
         </div>
       </section>
     </div>

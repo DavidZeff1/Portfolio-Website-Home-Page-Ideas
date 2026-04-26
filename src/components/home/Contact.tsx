@@ -1,5 +1,5 @@
-import { motion } from 'motion/react';
-import { Mail, Linkedin, Phone } from 'lucide-react';
+import { motion } from "motion/react";
+import { Mail, Linkedin, Phone } from "lucide-react";
 
 export function Contact() {
   return (
@@ -11,7 +11,9 @@ export function Contact() {
           viewport={{ once: true }}
           className="max-w-4xl mx-auto"
         >
-          <h2 className="text-4xl font-semibold text-neutral-900 mb-12">Let's Connect</h2>
+          <h2 className="text-4xl font-semibold text-neutral-900 mb-12">
+            Let's Connect
+          </h2>
 
           <div className="grid md:grid-cols-3 gap-6">
             <a
@@ -22,7 +24,9 @@ export function Contact() {
                 <Mail className="w-7 h-7 text-neutral-700 group-hover:text-white transition-colors duration-300" />
               </div>
               <h3 className="font-semibold text-neutral-900 mb-2">Email</h3>
-              <p className="text-neutral-600 text-sm break-all">shkedisaz@gmail.com</p>
+              <p className="text-neutral-600 text-sm break-all">
+                shkediaz@gmail.com
+              </p>
             </a>
 
             <a

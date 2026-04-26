@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { HomePage } from './components/HomePage';
-import { CaseStudy } from './components/CaseStudy';
+import { HomePage } from './components/home/HomePage';
+import { CaseStudyRouter } from './components/case-study/CaseStudyRouter';
 
 export default function App() {
   const [currentView, setCurrentView] = useState<'home' | 'project'>('home');
@@ -27,7 +27,7 @@ export default function App() {
       {currentView === 'home' ? (
         <HomePage onProjectClick={handleProjectClick} />
       ) : (
-        <CaseStudy projectId={selectedProject!} onBack={handleBackToHome} />
+        <CaseStudyRouter projectId={selectedProject!} onBack={handleBackToHome} />
       )}
     </div>
   );

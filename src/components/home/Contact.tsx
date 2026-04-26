@@ -15,7 +15,7 @@ export function Contact() {
 
           <div className="grid md:grid-cols-3 gap-6">
             <a
-              href="mailto:shkedisaz@gmail.com"
+              href="mailto:shkediaz@gmail.com"
               className="bg-white p-8 rounded-2xl transition-all duration-300 hover:shadow-2xl hover:-translate-y-1 group"
             >
               <div className="w-14 h-14 mx-auto mb-4 bg-neutral-100 rounded-full flex items-center justify-center group-hover:bg-neutral-900 transition-all duration-300">
